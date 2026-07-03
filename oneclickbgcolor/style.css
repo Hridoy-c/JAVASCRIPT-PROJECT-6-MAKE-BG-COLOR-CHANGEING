@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: var(--bg-color);
+}
+
+:root{
+    --bg-color: #333;
+    --bg-color-light: #555;
+}
+
+
+#changeColorBtn{
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--bg-color-light);
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+
+
